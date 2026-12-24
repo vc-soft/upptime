@@ -1,7 +1,7 @@
 url: $INVOICE_COLOMBIA
-status: up
-code: 200
-responseTime: 618
-lastUpdated: 2026-12-24T03:05:23.555Z
+status: down
+code: 502
+responseTime: 3330
+lastUpdated: 2026-12-24T15:04:36.464Z
 startTime: 2024-06-05T16:35:33.037Z
 generator: Upptime <https://github.com/upptime/upptime>
