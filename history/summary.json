@@ -4,19 +4,19 @@
     "url": "https://vc-soft.com",
     "icon": "https://icons.duckduckgo.com/ip3/vc-soft.com.ico",
     "slug": "site-principal",
-    "status": "up",
-    "uptime": "97.68%",
-    "uptimeDay": "96.24%",
-    "uptimeWeek": "91.22%",
+    "status": "down",
+    "uptime": "97.69%",
+    "uptimeDay": "99.75%",
+    "uptimeWeek": "91.19%",
     "uptimeMonth": "85.38%",
-    "uptimeYear": "94.40%",
-    "time": 11454,
-    "timeDay": 510,
-    "timeWeek": 12308,
-    "timeMonth": 15482,
-    "timeYear": 13050,
+    "uptimeYear": "94.41%",
+    "time": 11491,
+    "timeDay": 19785,
+    "timeWeek": 14220,
+    "timeMonth": 15945,
+    "timeYear": 13078,
     "dailyMinutesDown": {
-      "2026-08-25": 113,
+      "2026-08-25": 53,
       "2026-08-26": 352,
       "2026-08-27": 640,
       "2026-08-29": 440,
@@ -98,7 +98,8 @@
       "2026-12-17": 426,
       "2026-12-20": 431,
       "2026-12-21": 19,
-      "2026-12-23": 434
+      "2026-12-23": 434,
+      "2026-12-24": 4
     }
   },
   {
@@ -199,7 +200,7 @@
     "uptime": "95.43%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.66%",
+    "uptimeMonth": "99.43%",
     "uptimeYear": "94.45%",
     "time": 683,
     "timeDay": 655,
@@ -374,7 +375,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/training.vc-soft.com.ico",
     "slug": "training",
     "status": "up",
-    "uptime": "97.81%",
+    "uptime": "97.82%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -408,11 +409,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "crm",
     "status": "down",
-    "uptime": "82.48%",
-    "uptimeDay": "99.86%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.11%",
-    "uptimeYear": "77.00%",
+    "uptime": "82.46%",
+    "uptimeDay": "76.63%",
+    "uptimeWeek": "96.66%",
+    "uptimeMonth": "98.35%",
+    "uptimeYear": "76.94%",
     "time": 2025,
     "timeDay": 1971,
     "timeWeek": 1085,
@@ -513,7 +514,7 @@
       "2026-08-29": 174,
       "2026-11-28": 160,
       "2026-11-27": 229,
-      "2026-12-24": 2
+      "2026-12-24": 336
     }
   },
   {
@@ -522,11 +523,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "invoice-colombia",
     "status": "down",
-    "uptime": "82.36%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "77.11%",
+    "uptime": "82.34%",
+    "uptimeDay": "76.66%",
+    "uptimeWeek": "96.67%",
+    "uptimeMonth": "99.23%",
+    "uptimeYear": "77.04%",
     "time": 2167,
     "timeDay": 1974,
     "timeWeek": 1026,
@@ -624,7 +625,7 @@
       "2026-06-01": 457,
       "2026-08-30": 1168,
       "2026-08-29": 164,
-      "2026-12-24": 2
+      "2026-12-24": 336
     }
   },
   {
@@ -633,11 +634,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "invoice-chile",
     "status": "down",
-    "uptime": "82.35%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "77.07%",
+    "uptime": "82.33%",
+    "uptimeDay": "76.68%",
+    "uptimeWeek": "96.67%",
+    "uptimeMonth": "99.23%",
+    "uptimeYear": "77.01%",
     "time": 2079,
     "timeDay": 2026,
     "timeWeek": 1112,
@@ -735,7 +736,7 @@
       "2026-06-01": 457,
       "2026-08-30": 1168,
       "2026-08-29": 158,
-      "2026-12-24": 1
+      "2026-12-24": 336
     }
   },
   {
@@ -744,11 +745,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "invoice-argentina",
     "status": "down",
-    "uptime": "82.34%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "77.04%",
+    "uptime": "82.32%",
+    "uptimeDay": "76.71%",
+    "uptimeWeek": "96.67%",
+    "uptimeMonth": "99.23%",
+    "uptimeYear": "76.98%",
     "time": 2141,
     "timeDay": 1957,
     "timeWeek": 1082,
@@ -846,7 +847,7 @@
       "2026-06-01": 456,
       "2026-08-30": 1169,
       "2026-08-29": 154,
-      "2026-12-24": 1
+      "2026-12-24": 335
     }
   },
   {
